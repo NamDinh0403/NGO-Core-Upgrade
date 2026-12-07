@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T02:26:31.167Z",
+  "generatedAt": "2026-12-07T02:23:53.176Z",
   "minimumProcessedVersion": "5.0.0",
-  "latestCoreVersion": "9.5.0",
+  "latestCoreVersion": "10.0.0",
   "baseline": {
     "branch": "releases/4.6",
     "version": "4.6.0",
@@ -13,7 +13,8 @@
     "6": "6.10.0",
     "7": "7.8.0",
     "8": "8.10.0",
-    "9": "9.5.0"
+    "9": "9.5.0",
+    "10": "10.0.0"
   },
   "releases": [
     {
@@ -561,9 +562,19 @@
       "previousVersion": "9.4.0",
       "branch": "releases/9.5",
       "previousBranch": "releases/9.4",
-      "commit": "2e6980a50760f86d806120bccc62b5625c47e690",
+      "commit": "9057f5a11626aaa3129284d3615b525b79051651",
       "previousCommit": "36351d43ae707fe4054349b8e666c4d7a7ba8217",
       "candidatePath": "ingest/knowledge/candidates/releases/9.5.0.json",
+      "sourceFingerprintCurrent": true
+    },
+    {
+      "version": "10.0.0",
+      "previousVersion": "9.5.0",
+      "branch": "releases/10.0",
+      "previousBranch": "releases/9.5",
+      "commit": "8347a81005ad2d107d6102c3340f8955e7ac20e3",
+      "previousCommit": "9057f5a11626aaa3129284d3615b525b79051651",
+      "candidatePath": "ingest/knowledge/candidates/releases/10.0.0.json",
       "sourceFingerprintCurrent": true
     }
   ]

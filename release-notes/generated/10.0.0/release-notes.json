@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "version": "10.0.0",
+  "status": "DRAFT / IN PROGRESS",
+  "releaseDate": null,
+  "sourceRefs": [
+    {
+      "type": "git-diff",
+      "label": "Candidate record",
+      "value": "ingest/knowledge/candidates/releases/10.0.0.json"
+    }
+  ],
+  "summary": {
+    "mandatoryActions": 0,
+    "conditionalActions": 0,
+    "needsReviewActions": 1,
+    "newFeatures": 0,
+    "bugFixes": 0
+  },
+  "sections": {
+    "upgradeAndDeployment": {
+      "mandatoryActions": [],
+      "conditionalActions": [],
+      "needsReviewActions": [
+        {
+          "id": "action-c231acb4e2c1",
+          "version": "10.0.0",
+          "applicability": "needs_review",
+          "condition": "Confirm whether every client or only matching clients must run this item.",
+          "timing": "During Upgrade",
+          "owner": "Client Dev",
+          "action": "Review release 10.0.0 git-diff evidence",
+          "instructionsAndNotes": "Review release 10.0.0 git-diff evidence\nThe candidate contains 826 changed files (backend: 362, frontend: 376, shared: 88) but no matching release-note cards. Review the complete diff before classifying client actions: .github/copilot-instructions.md, .gitignore, ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/HelpDocumentationController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/Logframes2Controller.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/LogframesController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/MembershipChangeController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/NotificationController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/NotificationTemplateAdminController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/SubEntityImport/SubEntityImportController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/SubEntityImport/TaskImportController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/TaskAssignmentController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/TaskController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/TaskFlowController.cs, ngo-api-core/NGO/NGO.Core.API/BaseControllers/UserController.cs, ngo-api-core/NGO/NGO.Core.API/Controllers/AdminEntityConfigurationController.cs, ngo-api-core/NGO/NGO.Core.API/Controllers/ConfigurationController.cs",
+          "cardOrPr": [],
+          "category": "upgrade_action",
+          "needsReview": true,
+          "classificationReason": "structured-metadata",
+          "sourceSection": "git-diff-only",
+          "gitDiffSummary": "Matched key changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/HelpDocumentationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/Logframes2Controller.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/LogframesController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/MembershipChangeController.cs`, A `ngo-api-core/NGO/NGO.Core.API/BaseControllers/NotificationController.cs`, A `ngo-api-core/NGO/NGO.Core.API/BaseControllers/NotificationTemplateAdminController.cs`, A `ngo-api-core/NGO/NGO.Core.API/BaseControllers/SubEntityImport/SubEntityImportController.cs`, A `ngo-api-core/NGO/NGO.Core.API/BaseControllers/SubEntityImport/TaskImportController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/TaskAssignmentController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/TaskController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/TaskFlowController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/UserController.cs`, M `ngo-api-core/NGO/NGO.Core.API/Controllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/Controllers/ConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/Controllers/HelpDocumentationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/Controllers/MembershipChangeController.cs`, A `ngo-api-core/NGO/NGO.Core.API/Controllers/NotificationController.cs`, A `ngo-api-core/NGO/NGO.Core.API/Controllers/NotificationTemplateAdminController.cs`, M `ngo-api-core/NGO/NGO.Core.API/Controllers/TaskAssignmentController.cs`, A `ngo-api-core/NGO/NGO.Core.API/Controllers/TaskImportController.cs`, M `ngo-api-core/NGO/NGO.Core.API/Controllers/UserController.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/NotificationTemplate.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/TaskFlow.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/NotificationTemplate.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/TaskFlow.cs`"
+        }
+      ]
+    },
+    "releaseTracking": {
+      "newFeatures": [],
+      "bugFixes": []
+    }
+  },
+  "metadata": {
+    "sourceSections": [
+      "git-diff-only"
+    ],
+    "rawCardCount": 0,
+    "gitDiffFileCount": 826,
+    "unresolvedItems": []
+  }
+}

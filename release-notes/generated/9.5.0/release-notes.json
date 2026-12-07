@@ -44,7 +44,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 221 files (backend: 114, frontend: 47, shared: 60); representative changes: M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/FinancialTransactionController.cs`, M `ngo-api-core/NGO/NGO.Core.API/Controllers/FinancialTransactionController.cs`, M `ngo-api-core/NGO/NGO.Core.API/packages.lock.json`, M `ngo-api-core/NGO/NGO.Core.Common/Constants/DbConfigurationKeys.cs`, M `ngo-api-core/NGO/NGO.Core.Common/Constants/FieldName.cs`, M `ngo-api-core/NGO/NGO.Core.Common/NGO.Core.Common.csproj`."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 226 files (backend: 119, frontend: 47, shared: 60); representative changes: M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/FinancialTransactionController.cs`, M `ngo-api-core/NGO/NGO.Core.API/Controllers/FinancialTransactionController.cs`, M `ngo-api-core/NGO/NGO.Core.API/packages.lock.json`, M `ngo-api-core/NGO/NGO.Core.Common/Configurations/CoreAppSettings.cs`, M `ngo-api-core/NGO/NGO.Core.Common/Constants/DbConfigurationKeys.cs`, M `ngo-api-core/NGO/NGO.Core.Common/Constants/FieldName.cs`."
         }
       ],
       "conditionalActions": [
@@ -67,7 +67,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO/appsettings.json`"
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Infrastructure/SharePoint/Fields.cs`, M `ngo-api-core/NGO/NGO.Deployment/appsettings.json`, M `ngo-api-core/NGO/NGO/appsettings.json`"
         }
       ],
       "needsReviewActions": []
@@ -88,7 +88,7 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "[S] Update setting on library Document on rootsite",
-          "technicalSummary": "Matched key changes: M `ngo-api-core/NGO/NGO/appsettings.json`",
+          "technicalSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Infrastructure/SharePoint/Fields.cs`, M `ngo-api-core/NGO/NGO.Deployment/appsettings.json`, M `ngo-api-core/NGO/NGO/appsettings.json`",
           "clientImpact": "check if release pipeline / deployment appsettings.json having Core Update setting on library Document on rootsite"
         }
       ],
@@ -107,7 +107,7 @@
           "needsReview": false,
           "sourceSection": null,
           "bugDescription": "[Resource String/ Email] Failed to get resource string value for email title when title has configured [[TabDefinitionName]] on Current sprint - Core | Trello",
-          "rootCauseOrKeyFiles": "No deterministic note-to-file match. Release diff covers 221 files (backend: 114, frontend: 47, shared: 60); representative changes: M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/FinancialTransactionController.cs`, M `ngo-api-core/NGO/NGO.Core.API/Controllers/FinancialTransactionController.cs`, M `ngo-api-core/NGO/NGO.Core.API/packages.lock.json`, M `ngo-api-core/NGO/NGO.Core.Common/Constants/DbConfigurationKeys.cs`, M `ngo-api-core/NGO/NGO.Core.Common/Constants/FieldName.cs`, M `ngo-api-core/NGO/NGO.Core.Common/NGO.Core.Common.csproj`.",
+          "rootCauseOrKeyFiles": "No deterministic note-to-file match. Release diff covers 226 files (backend: 119, frontend: 47, shared: 60); representative changes: M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/FinancialTransactionController.cs`, M `ngo-api-core/NGO/NGO.Core.API/Controllers/FinancialTransactionController.cs`, M `ngo-api-core/NGO/NGO.Core.API/packages.lock.json`, M `ngo-api-core/NGO/NGO.Core.Common/Configurations/CoreAppSettings.cs`, M `ngo-api-core/NGO/NGO.Core.Common/Constants/DbConfigurationKeys.cs`, M `ngo-api-core/NGO/NGO.Core.Common/Constants/FieldName.cs`.",
           "extraClientAction": "Check in client code scripts and remove resource string keys with '_in_email' suffix"
         }
       ]
@@ -118,7 +118,7 @@
       "9.5.0"
     ],
     "rawCardCount": 2,
-    "gitDiffFileCount": 221,
+    "gitDiffFileCount": 226,
     "unresolvedItems": []
   }
 }

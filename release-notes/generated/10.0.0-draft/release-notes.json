@@ -8,6 +8,11 @@
       "type": "onenote",
       "label": "OneNote export",
       "value": "docs/onenote-core-release-notes.html"
+    },
+    {
+      "type": "git-diff",
+      "label": "Candidate record",
+      "value": "ingest/knowledge/candidates/releases/10.0.0.json"
     }
   ],
   "summary": {
@@ -34,7 +39,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Tools.RemoveRestrictedGroups/appsettings.json`, A `ngo-api-core/NGO/NGO.Core.Tools.SetIsExternalForUser/appsettings.json`, M `ngo-api-core/NGO/NGO.Deployment/appsettings.json`, M `ngo-api-core/NGO/NGO.Webjobs/NGO.WebJobs.Job/appsettings.json`, M `ngo-api-core/NGO/NGO/appsettings.json`"
         },
         {
           "id": "action-2b0847bca2f4",
@@ -50,7 +55,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-ddb0427fb639",
@@ -66,7 +71,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-6cb4e7dcd3e8",
@@ -87,7 +92,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-0ef9ca2c9604",
@@ -108,7 +113,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-d64ca8df2df9",
@@ -133,7 +138,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-b1d1627482be",
@@ -149,7 +154,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-f5bd624167c2",
@@ -165,7 +170,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Tools.RemoveRestrictedGroups/appsettings.json`, A `ngo-api-core/NGO/NGO.Core.Tools.SetIsExternalForUser/appsettings.json`, M `ngo-api-core/NGO/NGO.Deployment/appsettings.json`, M `ngo-api-core/NGO/NGO.Webjobs/NGO.WebJobs.Job/appsettings.json`, M `ngo-api-core/NGO/NGO/appsettings.json`"
         },
         {
           "id": "action-3665d023f519",
@@ -181,7 +186,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/src/environments/environment.ts`"
         },
         {
           "id": "action-a329353a3263",
@@ -202,7 +207,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`"
         },
         {
           "id": "action-b1a3410004a1",
@@ -223,7 +228,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Common/Constants/SharePoint.cs`"
         },
         {
           "id": "action-c3ae497c8e17",
@@ -252,7 +257,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/Role.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Permission.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Role.cs`"
         },
         {
           "id": "action-e4a942688337",
@@ -268,7 +273,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Permission.cs`"
         },
         {
           "id": "action-5b990b883fba",
@@ -289,7 +294,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/Role.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Role.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/DataModel/CoreUser.cs`, A `ngo-api-core/NGO/NGO.Core.Tools.RemoveRestrictedGroups/appsettings.json`, A `ngo-api-core/NGO/NGO.Core.Tools.SetIsExternalForUser/NGO.Core.Tools.SetIsExternalForUser.csproj`, A `ngo-api-core/NGO/NGO.Core.Tools.SetIsExternalForUser/appsettings.json`, M `ngo-api-core/NGO/NGO.Deployment/appsettings.json`, M `ngo-api-core/NGO/NGO.Webjobs/NGO.WebJobs.Job/appsettings.json`, M `ngo-api-core/NGO/NGO/appsettings.json`"
         },
         {
           "id": "action-d10c4d22f0e5",
@@ -314,7 +319,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Deployment/DataFixes/20261021_RemoveRestrictedDeputies.sql`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/Role.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Permission.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Role.cs`"
         },
         {
           "id": "action-cf8a6efb37c4",
@@ -335,7 +340,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/TaskFlow.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/TaskFlow.cs`, M `ngo-api-core/NGO/NGO.Core.Services/TaskFlowService.cs`, M `ngo-api-core/NGO/NGO.Core.Services/TaskService.cs`"
         },
         {
           "id": "action-5fb5425fc0e3",
@@ -351,7 +356,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/angular.json`"
         },
         {
           "id": "action-e2fed190a86f",
@@ -372,7 +377,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/Notification.cs`, M `ngo-client-core/src/app/app.module.ts`"
         },
         {
           "id": "action-dc3d42e75d57",
@@ -388,7 +393,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/Notification.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Permission.cs`, M `ngo-client-core/src/app/app-route.service.ts`"
         },
         {
           "id": "action-d537ff71e9cf",
@@ -404,7 +409,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/NotificationTemplate.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/NotificationTemplate.cs`, M `ngo-client-core/src/environments/environment.prod.ts`, M `ngo-client-core/src/environments/environment.ts`"
         },
         {
           "id": "action-dc9e8d9048af",
@@ -420,7 +425,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/NotificationTemplate.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/NotificationTemplateContent.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/NotificationTemplate.cs`, A `ngo-api-core/NGO/NGO.Core.Repositories/DataModel/Notification/CoreNotification.cs`, A `ngo-api-core/NGO/NGO.Core.Repositories/DataModel/Notification/CoreNotificationTemplate.cs`, A `ngo-api-core/NGO/NGO.Core.Repositories/DataModel/Notification/CoreNotificationTemplateContent.cs`"
         },
         {
           "id": "action-97855a204257",
@@ -436,7 +441,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Enums/NotificationType.cs`"
         },
         {
           "id": "action-5240de6e6ed1",
@@ -452,7 +457,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Services/NotificationCenter/NotificationHandler.cs`"
         },
         {
           "id": "action-47f32c3f8576",
@@ -468,7 +473,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/src/environments/environment.ts`"
         },
         {
           "id": "action-5589b21e0f02",
@@ -484,7 +489,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Enums/Permission.cs`"
         },
         {
           "id": "action-3c13dc8e6195",
@@ -500,7 +505,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/angular.json`"
         },
         {
           "id": "action-3e8422643085",
@@ -516,7 +521,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Infrastructure/SharePoint/Fields.cs`"
         },
         {
           "id": "action-22e2665f2e87",
@@ -532,7 +537,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-f6c37e93b199",
@@ -548,7 +553,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-86530466ca08",
@@ -564,7 +569,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/angular.json`"
         },
         {
           "id": "action-6e16a163f681",
@@ -580,7 +585,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/package.json`"
         },
         {
           "id": "action-9e79aff8dded",
@@ -596,7 +601,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/package.json`"
         },
         {
           "id": "action-a597795a4651",
@@ -612,7 +617,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/package.json`"
         },
         {
           "id": "action-a59a146525c9",
@@ -628,7 +633,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-de7d0ea4c6c8",
@@ -644,7 +649,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/angular.json`"
         },
         {
           "id": "action-1560dd35ce98",
@@ -660,7 +665,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-bc701981bbb0",
@@ -676,7 +681,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Tools.RemoveRestrictedGroups/appsettings.json`, A `ngo-api-core/NGO/NGO.Core.Tools.SetIsExternalForUser/appsettings.json`, M `ngo-api-core/NGO/NGO.Deployment/appsettings.json`, M `ngo-api-core/NGO/NGO.Webjobs/NGO.WebJobs.Job/appsettings.json`, M `ngo-api-core/NGO/NGO/appsettings.json`"
         },
         {
           "id": "action-addf5fa717e9",
@@ -692,7 +697,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-58f26a8928b7",
@@ -708,7 +713,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/src/environments/environment.ts`"
         },
         {
           "id": "action-18a847c0c86c",
@@ -724,7 +729,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Tools.RemoveRestrictedGroups/appsettings.json`, A `ngo-api-core/NGO/NGO.Core.Tools.SetIsExternalForUser/appsettings.json`, M `ngo-api-core/NGO/NGO.Deployment/appsettings.json`, M `ngo-api-core/NGO/NGO.Webjobs/NGO.WebJobs.Job/appsettings.json`, M `ngo-api-core/NGO/NGO/appsettings.json`"
         },
         {
           "id": "action-f3f19eeac082",
@@ -740,7 +745,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-a32a9db6a546",
@@ -756,7 +761,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/src/app/app.module.ts`"
         },
         {
           "id": "action-e01a394c3e00",
@@ -772,7 +777,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/src/environments/environment.ts`"
         },
         {
           "id": "action-2e59c3b5b18e",
@@ -788,7 +793,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Services/BaseService.cs`"
         },
         {
           "id": "action-8e82c1760e72",
@@ -804,7 +809,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Deployment/PdfTemplates/TaskTemplate.docx`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/TaskTemplate.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/TaskTemplate.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/DataModel/Task/CoreTask.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/DataModel/Task/CoreTaskTemplate.cs`"
         },
         {
           "id": "action-ff06f4a98433",
@@ -820,7 +825,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-ed7433cfe9af",
@@ -836,7 +841,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-9a998005a585",
@@ -852,7 +857,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-3381254168fd",
@@ -873,7 +878,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-bf1e8adfdd85",
@@ -898,7 +903,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-2caaf091ab92",
@@ -914,7 +919,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Tools.RemoveRestrictedGroups/Program.cs`, A `ngo-api-core/NGO/NGO.Core.Tools.SetIsExternalForUser/Program.cs`, M `ngo-api-core/NGO/NGO.Core.Tools.UpdatePaymentDocumentLinks/Program.cs`, M `ngo-client-core/src/app/app.module.ts`, M `ngo-client-core/src/environments/environment.ts`"
         },
         {
           "id": "action-644e130652c0",
@@ -930,7 +935,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Common/Configurations/CoreAppSettings.cs`, M `ngo-api-core/NGO/NGO.Core.Common/Constants/SharePoint.cs`, A `ngo-api-core/NGO/NGO.Core.Tools.RemoveRestrictedGroups/appsettings.json`, A `ngo-api-core/NGO/NGO.Core.Tools.SetIsExternalForUser/appsettings.json`, M `ngo-api-core/NGO/NGO.Deployment/appsettings.json`, M `ngo-api-core/NGO/NGO.Webjobs/NGO.WebJobs.Job/appsettings.json`, M `ngo-api-core/NGO/NGO/appsettings.json`"
         },
         {
           "id": "action-4981eab1c595",
@@ -946,7 +951,7 @@
           "needsReview": false,
           "classificationReason": "unconditional-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         }
       ],
       "conditionalActions": [
@@ -969,7 +974,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-d11169a7d487",
@@ -990,7 +995,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-79fd089ab4ad",
@@ -1011,7 +1016,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-484cb83737fe",
@@ -1040,7 +1045,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Tools.RemoveRestrictedGroups/appsettings.json`, A `ngo-api-core/NGO/NGO.Core.Tools.SetIsExternalForUser/appsettings.json`, M `ngo-api-core/NGO/NGO.Deployment/appsettings.json`, M `ngo-api-core/NGO/NGO.Webjobs/NGO.WebJobs.Job/appsettings.json`, M `ngo-api-core/NGO/NGO/appsettings.json`"
         },
         {
           "id": "action-e5ef806200bd",
@@ -1056,7 +1061,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-2d7fcd9c22c7",
@@ -1085,7 +1090,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Common/Constants/SharePoint.cs`"
         },
         {
           "id": "action-9186c86698bf",
@@ -1106,7 +1111,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/Role.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Role.cs`, A `ngo-api-core/NGO/NGO.Core.Repositories/BaseRestrictedRepository.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/Mapping/OptionsMapper/SearchAsTypeOptionsMapper.cs`"
         },
         {
           "id": "action-8bb727b0b051",
@@ -1127,7 +1132,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Deployment/PdfTemplates/TaskTemplate.docx`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/AssociatedTask.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/TaskTemplate.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Parameters/OptionMapperParameter.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/TaskTemplate.cs`, A `ngo-api-core/NGO/NGO.Core.Repositories/BaseRestrictedRepository.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/ConfigurationRepository.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/CoreContext.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/DataModel/CoreUser.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/DataModel/Task/CoreTask.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/DataModel/Task/CoreTaskTemplate.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/Mapping/OptionsMapper/UserOptionsMapper.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/Mapping/UserMapper.cs`"
         },
         {
           "id": "action-3a2bc471be0d",
@@ -1143,7 +1148,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-4cbad4fa1506",
@@ -1159,7 +1164,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Infrastructure/SharePoint/Fields.cs`"
         },
         {
           "id": "action-fbce83699d73",
@@ -1175,7 +1180,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Infrastructure/SharePoint/Fields.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`"
         },
         {
           "id": "action-af1717a3ab80",
@@ -1191,7 +1196,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Enums/Permission.cs`"
         },
         {
           "id": "action-6c0611e3934d",
@@ -1207,7 +1212,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Contact.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Contact.cs`"
         },
         {
           "id": "action-b88f8f63febe",
@@ -1223,7 +1228,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Infrastructure/SharePoint/Fields.cs`, A `ngo-api-core/NGO/NGO.Core.Tools.RemoveRestrictedGroups/appsettings.json`, A `ngo-api-core/NGO/NGO.Core.Tools.SetIsExternalForUser/appsettings.json`, M `ngo-api-core/NGO/NGO.Deployment/appsettings.json`, M `ngo-api-core/NGO/NGO.Webjobs/NGO.WebJobs.Job/appsettings.json`, M `ngo-api-core/NGO/NGO/appsettings.json`"
         },
         {
           "id": "action-3a49bea91f82",
@@ -1239,7 +1244,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-01eabb038e57",
@@ -1255,7 +1260,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Enums/TabFunctionId.cs`"
         },
         {
           "id": "action-bb5b9dd907b1",
@@ -1271,7 +1276,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/src/environments/environment.ts`"
         },
         {
           "id": "action-e88b76bf7b10",
@@ -1287,7 +1292,7 @@
           "needsReview": false,
           "classificationReason": "conditional-signal",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/Role.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Permission.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Role.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/TabFunctionId.cs`"
         }
       ],
       "needsReviewActions": [
@@ -1310,7 +1315,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-fdd2e44050ae",
@@ -1326,7 +1331,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-57c39f057c1c",
@@ -1347,7 +1352,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-d387f33a32a0",
@@ -1363,7 +1368,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-1b4fdab7e2db",
@@ -1379,7 +1384,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-70d97bf92edc",
@@ -1400,7 +1405,7 @@
           "needsReview": true,
           "classificationReason": "source-label-without-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-9365e144d37f",
@@ -1421,7 +1426,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-baf5ae96ebb2",
@@ -1442,7 +1447,7 @@
           "needsReview": true,
           "classificationReason": "source-label-without-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Common/Constants/SharePoint.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Permission/User.cs`"
         },
         {
           "id": "action-ac10c7f24752",
@@ -1463,7 +1468,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Enums/Permission.cs`"
         },
         {
           "id": "action-adaa20851dee",
@@ -1479,7 +1484,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`"
         },
         {
           "id": "action-e9fcd2334f5c",
@@ -1495,7 +1500,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Enums/Permission.cs`"
         },
         {
           "id": "action-79ab94405ab8",
@@ -1511,7 +1516,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-817ee88e7b34",
@@ -1527,7 +1532,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Permission/User.cs`"
         },
         {
           "id": "action-8cbe91769798",
@@ -1543,7 +1548,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`"
         },
         {
           "id": "action-6d3a992c67af",
@@ -1559,7 +1564,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/Notification.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Permission.cs`"
         },
         {
           "id": "action-e7019ca2646d",
@@ -1575,7 +1580,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Services/NotificationCenter/NotificationHandler.cs`"
         },
         {
           "id": "action-ee3e641b8033",
@@ -1591,7 +1596,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/NotificationRecipient.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/NotificationTemplate.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/NotificationTemplate.cs`, A `ngo-api-core/NGO/NGO.Core.Services/NotificationCenter/NotificationHandler.cs`"
         },
         {
           "id": "action-73f27fa354a3",
@@ -1607,7 +1612,7 @@
           "needsReview": true,
           "classificationReason": "source-label-without-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-6986df4214ff",
@@ -1628,7 +1633,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-f2474e7885f4",
@@ -1644,7 +1649,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-1d9fcdc4f48f",
@@ -1660,7 +1665,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-602d7a7763a9",
@@ -1676,7 +1681,7 @@
           "needsReview": true,
           "classificationReason": "source-label-without-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-fcaca3a73976",
@@ -1692,7 +1697,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-3400b2f2dfe8",
@@ -1708,7 +1713,7 @@
           "needsReview": true,
           "classificationReason": "source-label-without-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-21ddbb90582a",
@@ -1724,7 +1729,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-6c69fd8062ff",
@@ -1740,7 +1745,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/angular.json`"
         },
         {
           "id": "action-a514957183f2",
@@ -1756,7 +1761,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-b44426df9c4c",
@@ -1772,7 +1777,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-e0c85e85cda3",
@@ -1788,7 +1793,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-3a7863e8fce4",
@@ -1804,7 +1809,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-ecdd8d5fd3cd",
@@ -1820,7 +1825,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-0a451348b555",
@@ -1836,7 +1841,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-ca78654939dd",
@@ -1852,7 +1857,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "Matched key changes: M `ngo-client-core/src/environments/environment.ts`"
         },
         {
           "id": "action-f5cd65e8834a",
@@ -1868,7 +1873,7 @@
           "needsReview": true,
           "classificationReason": "source-label-without-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-5631dbc00b9c",
@@ -1889,7 +1894,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-b5309859a92a",
@@ -1910,7 +1915,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-ea15d752f951",
@@ -1926,7 +1931,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-daa10c663c59",
@@ -1947,7 +1952,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-19d68957f0ba",
@@ -1963,7 +1968,7 @@
           "needsReview": true,
           "classificationReason": "source-label-without-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-f0393027f840",
@@ -1979,7 +1984,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-f62970e6b9cc",
@@ -2000,7 +2005,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-29049376856e",
@@ -2016,7 +2021,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-d15a97e97ef3",
@@ -2032,7 +2037,7 @@
           "needsReview": true,
           "classificationReason": "source-label-without-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-d50760209f78",
@@ -2048,7 +2053,7 @@
           "needsReview": true,
           "classificationReason": "source-label-without-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-dc5144a34b57",
@@ -2064,7 +2069,7 @@
           "needsReview": true,
           "classificationReason": "source-label-without-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-a326e2363c41",
@@ -2080,7 +2085,7 @@
           "needsReview": true,
           "classificationReason": "source-label-without-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-08aefdf705f1",
@@ -2101,7 +2106,7 @@
           "needsReview": true,
           "classificationReason": "source-label-without-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-ae09dc96accf",
@@ -2122,7 +2127,7 @@
           "needsReview": true,
           "classificationReason": "source-label-without-action",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-e3198b0495e2",
@@ -2138,7 +2143,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-5caeea27566e",
@@ -2154,7 +2159,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-0ba42b19da80",
@@ -2170,7 +2175,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         },
         {
           "id": "action-20bb97110832",
@@ -2186,7 +2191,7 @@
           "needsReview": true,
           "classificationReason": "ambiguous-applicability",
           "sourceSection": null,
-          "gitDiffSummary": "No deterministic git-diff evidence was supplied for this note."
+          "gitDiffSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`."
         }
       ]
     },
@@ -2214,7 +2219,7 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "[Permission/Beneficiaries & Logframe] Remove Add, Edit and Delete permissions on Current sprint - Core | Trello",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/Role.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Permission.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Role.cs`",
           "clientImpact": "Action applies during the upgrade. Remove Add, Edit and Delete permissions on Current sprint - Core | Trello"
         },
         {
@@ -2231,13 +2236,13 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "[Admin UI] [Users] - New Users & Roles interface",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/Role.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Role.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/DataModel/CoreUser.cs`, A `ngo-api-core/NGO/NGO.Core.Tools.RemoveRestrictedGroups/appsettings.json`, A `ngo-api-core/NGO/NGO.Core.Tools.SetIsExternalForUser/NGO.Core.Tools.SetIsExternalForUser.csproj`, A `ngo-api-core/NGO/NGO.Core.Tools.SetIsExternalForUser/appsettings.json`, M `ngo-api-core/NGO/NGO.Deployment/appsettings.json`, M `ngo-api-core/NGO/NGO.Webjobs/NGO.WebJobs.Job/appsettings.json`, M `ngo-api-core/NGO/NGO/appsettings.json`",
           "clientImpact": "Action applies during the upgrade. Update appSettings.json (Core:AzureAd:Domain, Core:InternalDomains, ConnectionStrings) and run tool NGO.Core.Tools.SetIsExternalForUser"
         },
         {
           "id": "feature-fd3938c52f69",
           "version": "10.0.0-draft",
-          "moduleScope": "Shared / Cross-track",
+          "moduleScope": "Backend",
           "cardOrPr": [
             {
               "label": "Card",
@@ -2248,7 +2253,7 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "Enable permission Start page. Manage deputies. Edit",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Enums/Permission.cs`",
           "clientImpact": "No explicit client action was stated in the release source."
         },
         {
@@ -2265,31 +2270,31 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "[System task/Task name] Task name is not updated after editing",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`",
           "clientImpact": "No explicit client action was stated in the release source."
         },
         {
           "id": "feature-588569eaeccf",
           "version": "10.0.0-draft",
-          "moduleScope": "Shared / Cross-track",
+          "moduleScope": "Backend",
           "cardOrPr": [],
           "category": "feature",
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "If below 6.2: I don't think we have this case, but if yes, then write a custom client one-time script with your updates on the new system config 'NameFieldSetting' based on the value from Core.",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Infrastructure/SharePoint/Fields.cs`",
           "clientImpact": "- If below 6.2: I don't think we have this case, but if yes, then write a custom client one-time script with your updates on the new system config 'NameFieldSetting' based on the value from Core. If below 6.2: I don't think we have this case, but if yes, then write a custom client one-time script with your updates on the new system config 'NameFieldSetting' based on the val"
         },
         {
           "id": "feature-504875506afe",
           "version": "10.0.0-draft",
-          "moduleScope": "Shared / Cross-track",
+          "moduleScope": "Backend",
           "cardOrPr": [],
           "category": "feature",
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "[AfterDeployment] NameFieldSetting configuration will be also used to build approval name for Log (Id=8), Log2 (Id=15), Log3 (Id=24), Agreement(Id=10), Bank account, etc. Therefore you have to check if any one was be used, the approval task name of it should be as expected. If the approval task name is unexpected, write a custom client one-time script with your updates on the new system config 'NameFieldSetting' based on the value from your local env, this case you need to add \"approvalFieldName\": \"<field_name>\" for approval task name.",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Infrastructure/SharePoint/Fields.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`",
           "clientImpact": "check if any one was be used, the approval task name of it should be as expected NameFieldSetting configuration will be also used to build approval name for Log (Id=8), Log2 (Id=15), Log3 (Id=24), Agreement(Id=10), Bank account, etc. Therefore you have to check"
         },
         {
@@ -2306,7 +2311,7 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "[S] RTF Formatting: add \"List\" button (bullet and numerical) on Current sprint - Core | Trello",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`.",
           "clientImpact": "No explicit client action was stated in the release source."
         },
         {
@@ -2318,19 +2323,19 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "If you want to add new event:",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`.",
           "clientImpact": "No explicit client action was stated in the release source."
         },
         {
           "id": "feature-1375f51b0e35",
           "version": "10.0.0-draft",
-          "moduleScope": "Shared / Cross-track",
+          "moduleScope": "Backend",
           "cardOrPr": [],
           "category": "feature",
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "and MUST Remove the old register of NotificationHandler and add new one to DI using this code",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Model/Domain/Notification/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Model/Dto/Notification.cs`, A `ngo-api-core/NGO/NGO.Core.Services/NotificationCenter/NotificationHandler.cs`",
           "clientImpact": "No explicit client action was stated in the release source."
         },
         {
@@ -2342,7 +2347,7 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "New Syntax",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`.",
           "clientImpact": "No explicit client action was stated in the release source."
         },
         {
@@ -2359,7 +2364,7 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "Transaction of new funding source for funding plan are duplicated  :",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`.",
           "clientImpact": "No explicit client action was stated in the release source."
         },
         {
@@ -2376,7 +2381,7 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "[S] Beneficiaries tab: Add config option to hide Donor disaggregation column on roll-up tabs on Current sprint - Core | Trello",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`.",
           "clientImpact": "No explicit client action was stated in the release source."
         },
         {
@@ -2388,7 +2393,7 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "Adding a new configuration named beneficiarySortTypeInList in BeneficiarySetting with values 1 or 2 (default will be 2). These two values will correspond to the following scenarios:",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`.",
           "clientImpact": "No explicit client action was stated in the release source."
         },
         {
@@ -2400,7 +2405,7 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "[For Upgrade Person] Only for client environments, add check list item to inform PM/AM about authentication platform change in Entra ID after deployment, so they can notify clients to clear browser cache if needed.",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "Matched key changes: M `ngo-client-core/src/environments/environment.ts`",
           "clientImpact": "Only for client environments, add check list item to inform PM/AM about authentication platform change in Entra ID after deployment, so they can notify clients to clear browser cache if needed Only for client environments, add check list item to inform PM/AM about authentication platform change in Entra ID after deployment, so they can notify clients to clear browser cac"
         },
         {
@@ -2417,7 +2422,7 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "[S] Finance / Budget: when project periods have been changes, the budget row values out of from new period must be removed in draft version",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`.",
           "clientImpact": "No explicit client action was stated in the release source."
         },
         {
@@ -2429,7 +2434,7 @@
           "needsReview": false,
           "sourceSection": null,
           "featureOrChange": "[S] Permissions, Members tab - Validation for Partner users (Guest) accounts to only be able to be added as Partner members",
-          "technicalSummary": "No deterministic git-diff evidence was supplied for this note.",
+          "technicalSummary": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/Role.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Permission/User.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Permission.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/Role.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Enums/TabFunctionId.cs`",
           "clientImpact": "check if CoreConfigurations for RestrictedGlobalRolesInViews in case ALways Update = 0, if yes run script Datafixes/ 20230811_UpdateCoreConfigurationForPartnerUser"
         }
       ],
@@ -2437,7 +2442,7 @@
         {
           "id": "bugfix-9bde0f41db7b",
           "version": "10.0.0-draft",
-          "moduleScope": "Database / Deployment",
+          "moduleScope": "Backend",
           "cardOrPr": [
             {
               "label": "Card",
@@ -2448,7 +2453,7 @@
           "needsReview": false,
           "sourceSection": null,
           "bugDescription": "[S] Approval pdf can't open when contain # character on Current sprint - Core | Trello",
-          "rootCauseOrKeyFiles": "No deterministic git-diff evidence was supplied for this note.",
+          "rootCauseOrKeyFiles": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`",
           "extraClientAction": "Run NGO.Core.Tools.EnsureApprovalFileLinkPreviewMode . See details in file README.md."
         },
         {
@@ -2465,7 +2470,7 @@
           "needsReview": false,
           "sourceSection": null,
           "bugDescription": "[Analyse/Logframe Indicator tracker] Is Latest Reported Period are not working right on Current sprint - Core | Trello",
-          "rootCauseOrKeyFiles": "No deterministic git-diff evidence was supplied for this note.",
+          "rootCauseOrKeyFiles": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`.",
           "extraClientAction": "Check whether the client project includes customizations for the CoreAnalyseLogframeObjectiveView and CoreAnalyseLogframeReporting views. Check whether the client project includes customizations for the CoreAnalyseLogframeObjectiveView and CoreAnalyseLogframeReporting views, and apply the following card updates accor"
         },
         {
@@ -2490,7 +2495,7 @@
           "needsReview": false,
           "sourceSection": null,
           "bugDescription": "﷟HYPERLINK \" All indicators are deleted when switching from any objective level to Activity level. Should we fix this?  All indicators are deleted when switching from any objective level to Activity level. Should we fix this?",
-          "rootCauseOrKeyFiles": "No deterministic git-diff evidence was supplied for this note.",
+          "rootCauseOrKeyFiles": "Matched key changes: A `ngo-api-core/NGO/NGO.Core.Tools.RemoveRestrictedGroups/appsettings.json`, A `ngo-api-core/NGO/NGO.Core.Tools.SetIsExternalForUser/appsettings.json`, M `ngo-api-core/NGO/NGO.Deployment/appsettings.json`, M `ngo-api-core/NGO/NGO.Webjobs/NGO.WebJobs.Job/appsettings.json`, M `ngo-api-core/NGO/NGO/appsettings.json`",
           "extraClientAction": "Client developers: If system config \"LogframeSetting\" has AlwaysUpdate = 1: must check and update manually to ensure value for \"objectiveLevelsWithInputOnly\" is correct after upgrade (if AlwaysUpdate = 0, data will be auto fixed). Fill data in appsettings.json of the tool and run tool CleanupDocumentReferences. After running, open folder specified and we will receive"
         },
         {
@@ -2507,19 +2512,19 @@
           "needsReview": false,
           "sourceSection": null,
           "bugDescription": "﷟HYPERLINK \" Fix iframes and maps after introduction of CSP on Current sprint - Core | Trello  Fix iframes and maps after introduction of CSP on Current sprint - Core | Trello",
-          "rootCauseOrKeyFiles": "No deterministic git-diff evidence was supplied for this note.",
+          "rootCauseOrKeyFiles": "No deterministic note-to-file match. Release diff covers 826 files (backend: 362, frontend: 376, shared: 88); representative changes: M `.github/copilot-instructions.md`, M `.gitignore`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AIWriterController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminEntityConfigurationController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/AdminIATIPageController.cs`, M `ngo-api-core/NGO/NGO.Core.API/BaseControllers/ConfigurationController.cs`.",
           "extraClientAction": "None stated in the release source."
         },
         {
           "id": "bugfix-df7531f2f94c",
           "version": "10.0.0-draft",
-          "moduleScope": "Shared / Cross-track",
+          "moduleScope": "Backend",
           "cardOrPr": [],
           "category": "bugfix",
           "needsReview": false,
           "sourceSection": null,
           "bugDescription": "Please be advised this function doesn't work together with the function \"Upload recipt(s)\" for payments. If this function is enabled, it needs to be turned off by setting AddFinalDocuments = NULL in CoreTaskTemplates before enabling Cancel Payment and Mark as Paid. Also conder tasks that are currently in the \"Waiting for finalization\" stage.",
-          "rootCauseOrKeyFiles": "No deterministic git-diff evidence was supplied for this note.",
+          "rootCauseOrKeyFiles": "Matched key changes: M `ngo-api-core/NGO/NGO.Core.Deployment/PdfTemplates/TaskTemplate.docx`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Domain/Task/TaskTemplate.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/Task.cs`, M `ngo-api-core/NGO/NGO.Core.Model/Dto/Task/TaskTemplate.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/DataModel/Task/CoreTask.cs`, M `ngo-api-core/NGO/NGO.Core.Repositories/DataModel/Task/CoreTaskTemplate.cs`",
           "extraClientAction": "update CoreTaskTemplates set AddFinalAttachments = null where Id = 7"
         }
       ]
@@ -2533,7 +2538,7 @@
       "10.0.0 (Beta)"
     ],
     "rawCardCount": 134,
-    "gitDiffFileCount": 0,
+    "gitDiffFileCount": 826,
     "unresolvedItems": []
   }
 }

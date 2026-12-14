@@ -1,23 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T02:23:53.176Z",
+  "generatedAt": "2026-12-14T02:57:34.735Z",
   "minimumProcessedVersion": "5.0.0",
-  "latestDiscoveredCoreVersion": "10.0.0",
+  "latestDiscoveredCoreVersion": "10.1.0",
   "latestReleaseByMajor": {
     "5": "5.17.0",
     "6": "6.10.0",
     "7": "7.8.0",
     "8": "8.10.0",
     "9": "9.5.0",
-    "10": "10.0.0"
+    "10": "10.1.0"
   },
   "duplicateBranches": [],
   "versionsAdded": [
-    "10.0.0"
+    "10.1.0"
   ],
-  "versionsUpdated": [
-    "9.5.0"
-  ],
+  "versionsUpdated": [],
   "versionsSkippedUnchanged": [
     "5.0.0",
     "5.1.0",
@@ -72,7 +70,9 @@
     "9.1.0",
     "9.2.0",
     "9.3.0",
-    "9.4.0"
+    "9.4.0",
+    "9.5.0",
+    "10.0.0"
   ],
   "incrementalComparisons": [
     "4.6.0 -> 5.0.0",
@@ -130,7 +130,8 @@
     "9.2.0 -> 9.3.0",
     "9.3.0 -> 9.4.0",
     "9.4.0 -> 9.5.0",
-    "9.5.0 -> 10.0.0"
+    "9.5.0 -> 10.0.0",
+    "10.0.0 -> 10.1.0"
   ],
   "removedBelowMinimum": [],
   "existingKnowledgeLocations": {
@@ -195,6 +196,7 @@
       "frontend/skills/validate-local-repositories/SKILL.md",
       "ingest/README.md",
       "ingest/config/core-repository.yaml",
+      "ingest/knowledge/candidates/releases/10.0.0.json",
       "ingest/knowledge/candidates/releases/5.0.0.json",
       "ingest/knowledge/candidates/releases/5.1.0.json",
       "ingest/knowledge/candidates/releases/5.10.0.json",
@@ -427,6 +429,7 @@
       "frontend/skills/inventory-client-frontend/SKILL.md",
       "frontend/skills/resolve-target-packages/SKILL.md",
       "frontend/skills/validate-local-repositories/SKILL.md",
+      "ingest/knowledge/candidates/releases/10.0.0.json",
       "ingest/knowledge/candidates/releases/5.0.0.json",
       "ingest/knowledge/candidates/releases/5.15.0.json",
       "ingest/knowledge/candidates/releases/5.2.0.json",
@@ -676,6 +679,7 @@
       "frontend/skills/resolve-target-packages/schemas/output.schema.json",
       "frontend/skills/validate-local-repositories/schemas/input.schema.json",
       "frontend/skills/validate-local-repositories/schemas/output.schema.json",
+      "ingest/knowledge/candidates/releases/10.0.0.json",
       "ingest/knowledge/candidates/releases/5.12.0.json",
       "ingest/knowledge/candidates/releases/5.5.0.json",
       "ingest/knowledge/candidates/releases/6.0.0.json",
@@ -928,6 +932,7 @@
       "frontend/knowledge/derived/syntax-migration-patterns.md",
       "frontend/knowledge/raw/release-note-import/import-manifest.json",
       "frontend/knowledge/raw/release-note-import/release-notes-sanitized.md",
+      "ingest/knowledge/candidates/releases/10.0.0.json",
       "ingest/knowledge/candidates/releases/5.0.0.json",
       "ingest/knowledge/candidates/releases/5.1.0.json",
       "ingest/knowledge/candidates/releases/5.10.0.json",
@@ -1178,6 +1183,7 @@
       "frontend/skills/investigate-frontend-failure/SKILL.md",
       "ingest/README.md",
       "ingest/config/core-repository.yaml",
+      "ingest/knowledge/candidates/releases/10.0.0.json",
       "ingest/knowledge/candidates/releases/5.3.0.json",
       "ingest/knowledge/candidates/releases/6.7.0.json",
       "ingest/knowledge/candidates/releases/7.0.0.json",
@@ -1234,6 +1240,7 @@
       "frontend/knowledge/raw/release-note-import/import-manifest.json",
       "frontend/knowledge/raw/release-note-import/release-notes-sanitized.md",
       "ingest/README.md",
+      "ingest/knowledge/candidates/releases/10.0.0.json",
       "ingest/knowledge/candidates/releases/9.1.0.json",
       "ingest/knowledge/candidates/releases/9.2.0.json",
       "ingest/knowledge/candidates/synchronization-report.json",
@@ -1258,6 +1265,7 @@
       "frontend/knowledge/raw/release-note-import/release-notes-sanitized.md",
       "frontend/skills/ingest-core-release/evals/ingested.output.json",
       "frontend/tests/fixtures/core-repo/package.json",
+      "ingest/knowledge/candidates/releases/10.0.0.json",
       "ingest/knowledge/candidates/releases/8.7.0.json",
       "ingest/knowledge/candidates/releases/9.2.0.json",
       "ingest/knowledge/candidates/releases/9.3.0.json",
@@ -1294,6 +1302,7 @@
       "frontend/knowledge/raw/release-note-import/import-manifest.json",
       "frontend/knowledge/raw/release-note-import/release-notes-sanitized.md",
       "ingest/config/approved-release-ref-mappings.json",
+      "ingest/knowledge/candidates/releases/10.0.0.json",
       "ingest/knowledge/candidates/releases/9.4.0.json",
       "ingest/knowledge/candidates/releases/9.5.0.json",
       "ingest/knowledge/candidates/synchronization-report.json",
@@ -1307,6 +1316,7 @@
       "frontend/docs/operations/import-release-notes.md",
       "frontend/knowledge/raw/release-note-import/import-manifest.json",
       "frontend/knowledge/raw/release-note-import/release-notes-sanitized.md",
+      "ingest/knowledge/candidates/releases/10.0.0.json",
       "ingest/knowledge/candidates/releases/9.5.0.json",
       "ingest/knowledge/candidates/synchronization-report.json",
       "ingest/knowledge/candidates/version-manifest.json",
@@ -1342,6 +1352,7 @@
       "frontend/knowledge/derived/install-procedure.md",
       "frontend/knowledge/derived/syntax-migration-patterns.md",
       "frontend/knowledge/raw/release-note-import/release-notes-sanitized.md",
+      "ingest/knowledge/candidates/releases/10.0.0.json",
       "ingest/knowledge/candidates/releases/5.0.0.json",
       "ingest/knowledge/candidates/releases/5.1.0.json",
       "ingest/knowledge/candidates/releases/5.10.0.json",
@@ -1405,6 +1416,7 @@
       "ingest/knowledge/candidates/releases/9.4.1/manifest.json",
       "ingest/knowledge/candidates/releases/9.4.1/release-notes.md",
       "ingest/knowledge/candidates/synchronization-report.json",
+      "ingest/knowledge/candidates/version-manifest.json",
       "ingest/knowledge/canonical/releases/5.12.0/release.yaml",
       "ingest/knowledge/canonical/releases/5.14.0/release.yaml",
       "ingest/knowledge/canonical/releases/6.0.0/release.yaml",
@@ -1431,7 +1443,8 @@
       "ingest/knowledge/canonical/releases/9.4.0/release.yaml",
       "ingest/knowledge/canonical/releases/9.5.0/release.yaml",
       "ingest/knowledge/canonical/versions/version-manifest.json"
-    ]
+    ],
+    "10.1.0": []
   },
   "validation": {
     "passed": true,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T02:57:34.735Z",
+  "generatedAt": "2026-12-28T02:36:39.980Z",
   "minimumProcessedVersion": "5.0.0",
   "latestDiscoveredCoreVersion": "10.1.0",
   "latestReleaseByMajor": {
@@ -12,10 +12,10 @@
     "10": "10.1.0"
   },
   "duplicateBranches": [],
-  "versionsAdded": [
+  "versionsAdded": [],
+  "versionsUpdated": [
     "10.1.0"
   ],
-  "versionsUpdated": [],
   "versionsSkippedUnchanged": [
     "5.0.0",
     "5.1.0",
@@ -430,6 +430,7 @@
       "frontend/skills/resolve-target-packages/SKILL.md",
       "frontend/skills/validate-local-repositories/SKILL.md",
       "ingest/knowledge/candidates/releases/10.0.0.json",
+      "ingest/knowledge/candidates/releases/10.1.0.json",
       "ingest/knowledge/candidates/releases/5.0.0.json",
       "ingest/knowledge/candidates/releases/5.15.0.json",
       "ingest/knowledge/candidates/releases/5.2.0.json",
@@ -933,6 +934,7 @@
       "frontend/knowledge/raw/release-note-import/import-manifest.json",
       "frontend/knowledge/raw/release-note-import/release-notes-sanitized.md",
       "ingest/knowledge/candidates/releases/10.0.0.json",
+      "ingest/knowledge/candidates/releases/10.1.0.json",
       "ingest/knowledge/candidates/releases/5.0.0.json",
       "ingest/knowledge/candidates/releases/5.1.0.json",
       "ingest/knowledge/candidates/releases/5.10.0.json",
@@ -1353,6 +1355,7 @@
       "frontend/knowledge/derived/syntax-migration-patterns.md",
       "frontend/knowledge/raw/release-note-import/release-notes-sanitized.md",
       "ingest/knowledge/candidates/releases/10.0.0.json",
+      "ingest/knowledge/candidates/releases/10.1.0.json",
       "ingest/knowledge/candidates/releases/5.0.0.json",
       "ingest/knowledge/candidates/releases/5.1.0.json",
       "ingest/knowledge/candidates/releases/5.10.0.json",
@@ -1444,7 +1447,11 @@
       "ingest/knowledge/canonical/releases/9.5.0/release.yaml",
       "ingest/knowledge/canonical/versions/version-manifest.json"
     ],
-    "10.1.0": []
+    "10.1.0": [
+      "ingest/knowledge/candidates/releases/10.1.0.json",
+      "ingest/knowledge/candidates/synchronization-report.json",
+      "ingest/knowledge/candidates/version-manifest.json"
+    ]
   },
   "validation": {
     "passed": true,

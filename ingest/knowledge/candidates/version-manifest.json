@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T02:57:34.735Z",
+  "generatedAt": "2026-12-28T02:36:39.980Z",
   "minimumProcessedVersion": "5.0.0",
   "latestCoreVersion": "10.1.0",
   "baseline": {
@@ -582,7 +582,7 @@
       "previousVersion": "10.0.0",
       "branch": "releases/10.1",
       "previousBranch": "releases/10.0",
-      "commit": "f08bb2513aa834dd18f751f584a34b459f4db0c6",
+      "commit": "39214dffd980a7586d8fd8ae1eaf03408b3697c0",
       "previousCommit": "8347a81005ad2d107d6102c3340f8955e7ac20e3",
       "candidatePath": "ingest/knowledge/candidates/releases/10.1.0.json",
       "sourceFingerprintCurrent": true
